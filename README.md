@@ -20,6 +20,12 @@ We have a vast amount of [official documentation](https://docs.unrealengine.com)
 If you need more, just ask! Many Epic developers read the [Discussion](https://forums.unrealengine.com/latest?exclude_tag=question) and [Q&A](https://forums.unrealengine.com/tag/question) forums on the [Epic Games Dev Community](https://dev.epicgames.com/community/) site, and we're proud to be part of a well-meaning, friendly, and welcoming community of thousands.
 
 
+Fork goals
+----------
+
+This fork aims to slim down and modularize Unreal Engine. Built-in optional features such as Nanite and Lumen are intended to move into engine plugins that can be fully disabled, so users can leave out features they do not need while keeping the core engine smaller and independent of them.
+
+
 Branches
 --------
 

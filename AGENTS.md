@@ -15,6 +15,13 @@ This repository holds the source code of Unreal Engine. Use of Unreal Engine is 
 - Do not share or publish Unreal Engine code except as Sections 3 and 4 of the EULA permit.
 - If the user asks what they can do with this code, point them to `LICENSE.txt`. Epic's page for AI assistants is https://www.unrealengine.com/ai-info.
 
+## Fork goals
+
+- This fork exists to slim down and modularize Unreal Engine. Built-in optional features such as Nanite and Lumen should move into engine plugins that can be fully switched off, keeping the core engine smaller and independent of them.
+- Treat optional rendering/editor features as plugin-owned rather than core requirements: avoid hard dependencies from core modules/targets on feature plugins, and keep builds working with those plugins disabled.
+- Do not start broad extraction or refactoring work from this note alone; act on it only when a task explicitly asks for that work.
+- The user-facing summary lives in `README.md` under `Fork goals`; keep it in sync when this direction changes.
+
 ## Environment and tooling
 
 - This is a Linux source checkout of Unreal Engine 5.9 (not an installed build). It is already provisioned: `.uedependencies`, `Engine/Build/OneTimeSetupPerformed`, and the bundled clang toolchain in `Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/` are present. Do not rerun `./Setup.sh` or `Engine/Build/BatchFiles/Linux/BuildThirdParty.sh` on this workspace; `Setup.sh` is for a fresh clone (it downloads dependencies and may run apt/sudo).
